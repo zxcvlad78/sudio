@@ -5,6 +5,13 @@
 #include "appargs.h"
 #include "ctx.h"
 
+struct su_appui {
+
+};
+struct su_appui su_appui_default() {
+
+}
+
 int main(int argc, char **argv)
 {
     struct su_appargs appargs = su_appargs_make(argc, argv);
@@ -12,15 +19,18 @@ int main(int argc, char **argv)
 
     InitWindow(ctx.window.width, ctx.window.height, "Sudio");
 
+    printf("filepath: %s\nvolume:%f\n", appargs.filepath, appargs.volume);
+
     ma_engine engine;
     ma_result result = ma_engine_init(NULL, &engine);
     if (result != MA_SUCCESS) {
-        printf("Failed to initialize miniaudio: %d\n", result);
+        fprintf(stderr, "Failed to initialize miniaudio: %d\n", result);
         CloseWindow();
         return 1;
     }
 
-    ma_engine_play_sound(&engine, "data/sound.wav", NULL);
+    ma_engine_set_volume(&engine, appargs.volume);
+    ma_engine_play_sound(&engine, appargs.filepath, NULL);
 
     SetTargetFPS(120);
 
@@ -28,10 +38,7 @@ int main(int argc, char **argv)
     {
         BeginDrawing();
 
-        ClearBackground(RAYWHITE);
-
-        DrawText("Sudio", 280, 180, 30, DARKGRAY);
-        DrawFPS(10, 10);
+        ClearBackground(DARKGRAY);
 
         EndDrawing();
     }
