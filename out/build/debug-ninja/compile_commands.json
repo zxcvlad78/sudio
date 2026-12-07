@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja",
+  "command": "/usr/bin/cc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/zxcvlxd/dev/c/sudio/vendor/miniaudio -g -std=c11 -o CMakeFiles/sudio.dir/src/main.c.o -c /home/zxcvlxd/dev/c/sudio/src/main.c",
+  "file": "/home/zxcvlxd/dev/c/sudio/src/main.c",
+  "output": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/sudio.dir/src/main.c.o"
+},
+{
+  "directory": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja",
+  "command": "/usr/bin/cc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/zxcvlxd/dev/c/sudio/vendor/miniaudio -g -std=c11 -o CMakeFiles/sudio.dir/src/ctx.c.o -c /home/zxcvlxd/dev/c/sudio/src/ctx.c",
+  "file": "/home/zxcvlxd/dev/c/sudio/src/ctx.c",
+  "output": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/sudio.dir/src/ctx.c.o"
+},
+{
+  "directory": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja",
+  "command": "/usr/bin/cc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/zxcvlxd/dev/c/sudio/vendor/miniaudio -g -std=c11 -o CMakeFiles/sudio.dir/src/appargs.c.o -c /home/zxcvlxd/dev/c/sudio/src/appargs.c",
+  "file": "/home/zxcvlxd/dev/c/sudio/src/appargs.c",
+  "output": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/sudio.dir/src/appargs.c.o"
+},
+{
+  "directory": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja",
+  "command": "/usr/bin/cc -I/home/zxcvlxd/dev/c/sudio/vendor/miniaudio -g -std=c11 -o vendor/miniaudio/CMakeFiles/miniaudio.dir/miniaudio.c.o -c /home/zxcvlxd/dev/c/sudio/vendor/miniaudio/miniaudio.c",
+  "file": "/home/zxcvlxd/dev/c/sudio/vendor/miniaudio/miniaudio.c",
+  "output": "/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/vendor/miniaudio/CMakeFiles/miniaudio.dir/miniaudio.c.o"
+}
+]

@@ -1,0 +1,7 @@
+# ninja log v7
+1	68	1796677025875926507	CMakeFiles/sudio.dir/src/main.c.o	1d03f7b71297517
+0	3025	1796675004760787762	vendor/miniaudio/CMakeFiles/miniaudio.dir/miniaudio.c.o	9fcb44edc42774a
+3025	3057	1796675007787251347	vendor/miniaudio/libminiaudio.a	e6e8e647bb51025e
+68	107	1796677025942925401	sudio	41d3d01ab29be725
+1	20	1796677012178820203	CMakeFiles/sudio.dir/src/ctx.c.o	d5e15279ef8ed85e
+1	20	1796677012178964731	CMakeFiles/sudio.dir/src/appargs.c.o	487863574d78760b

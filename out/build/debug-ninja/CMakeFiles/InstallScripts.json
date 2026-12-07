@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/cmake_install.cmake",
+		"/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/vendor/miniaudio/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
