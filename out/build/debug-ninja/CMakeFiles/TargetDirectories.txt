@@ -1,6 +1,0 @@
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/sudio.dir
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/edit_cache.dir
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/CMakeFiles/rebuild_cache.dir
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/vendor/miniaudio/CMakeFiles/miniaudio.dir
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/vendor/miniaudio/CMakeFiles/edit_cache.dir
-/home/zxcvlxd/dev/c/sudio/out/build/debug-ninja/vendor/miniaudio/CMakeFiles/rebuild_cache.dir
